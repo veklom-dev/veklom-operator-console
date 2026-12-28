@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/veklom-dev/vgs-004/schemas/veklom.schema.json",
+  "title": "VEKLOM VGS-004 Corporate Repository Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "organization",
+    "product",
+    "repository",
+    "capabilities",
+    "limitations",
+    "architecture",
+    "distribution",
+    "verification",
+    "security",
+    "privacy",
+    "intellectual_property",
+    "licensing",
+    "commercial",
+    "discovery",
+    "governance",
+    "roadmap",
+    "support",
+    "contributions",
+    "legal",
+    "manifest"
+  ],
+  "properties": {
+    "schema": {
+      "type": "object",
+      "required": ["id", "version", "manifest_type", "visibility", "validation_status"],
+      "properties": {
+        "id": { "const": "VGS-004" },
+        "version": { "type": "string", "minLength": 1 },
+        "manifest_type": { "const": "corporate-product" },
+        "visibility": { "enum": ["public", "private", "internal"] },
+        "validation_status": { "enum": ["PENDING", "PASSED", "FAILED"] },
+        "last_reviewed": { "type": ["string", "null"] }
+      }
+    },
+    "organization": { "type": "object", "required": ["legal_name", "brand_name", "jurisdiction", "governing_statute"] },
+    "product": {
+      "type": "object",
+      "required": ["id", "name", "slug", "version", "development_status", "commercial_status"],
+      "properties": {
+        "development_status": { "enum": ["VERIFIED", "IMPLEMENTED", "EXPERIMENTAL", "PLANNED", "RESTRICTED", "DEPRECATED"] },
+        "commercial_status": { "enum": ["RESEARCH", "PREVIEW", "PILOT", "AVAILABLE", "DEPRECATED"] }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "required": ["id", "name", "classification", "visibility", "default_branch"],
+      "properties": {
+        "classification": { "enum": ["DISCOVERY", "SOURCE", "DISTRIBUTION"] },
+        "visibility": { "enum": ["PUBLIC", "PRIVATE", "INTERNAL"] }
+      }
+    },
+    "capabilities": { "type": "object" },
+    "limitations": { "type": "object" },
+    "architecture": { "type": "object" },
+    "distribution": { "type": "object" },
+    "verification": { "type": "object" },
+    "security": { "type": "object" },
+    "privacy": { "type": "object" },
+    "intellectual_property": { "type": "object" },
+    "licensing": { "type": "object" },
+    "commercial": { "type": "object" },
+    "discovery": { "type": "object" },
+    "governance": { "type": "object" },
+    "roadmap": { "type": "object" },
+    "support": { "type": "object" },
+    "contributions": { "type": "object" },
+    "legal": { "type": "object" },
+    "manifest": { "type": "object" }
+  }
+}

@@ -1,0 +1,16 @@
+name: VGS-004 Compliance Gate
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate VGS-004 manifest and required docs
+        run: node scripts/validate-vgs004.mjs
