@@ -1,179 +1,201 @@
 # ============================================================
 # VEKLOM CORPORATE REPOSITORY MANIFEST
-# Standard: VGS-004
-# Schema Version: 1.0.0-draft
+# Standard: VGS-004 Corporate Release Gate v1.0
+# Descriptive metadata only; approved_for_publication stays false
+# until formal legal, security, and corporate sign-off.
 # ============================================================
 
 schema:
-  id: "VGS-004"
-  version: "1.0.0-draft"
-  manifest_type: "corporate-product"
-  visibility: "public"
-  validation_status: "PENDING"
-  last_reviewed: "2026-12-28"
-
+  id: VGS-004
+  version: 1.0.0
+  manifest_type: corporate-product
+  visibility: public
+  validation_status: CONDITIONAL_PASS
+  last_reviewed: '2026-12-29'
 organization:
-  legal_name: "Veklom Inc."
-  brand_name: "VEKLOM"
-  jurisdiction: "CA"
-  province: "ON"
-  governing_statute: "Canada Business Corporations Act"
+  legal_name: Veklom Inc.
+  brand_name: VEKLOM
+  jurisdiction: CA
+  province: 'ON'
+  governing_statute: Canada Business Corporations Act
   incorporation:
-    status: "REPORTED"
+    status: REPORTED
     corporation_number: null
-    verification_status: "PENDING"
+    verification_status: PENDING
     evidence_reference: null
-  website: "https://veklom.com"
-  tagline: "Where Cloud Meets Its Private Side."
+  website: https://veklom.com
+  tagline: Where Cloud Meets Its Private Side.
   government_affiliation:
     claimed: false
     endorsement_claimed: false
-
 product:
-  id: "VKLM-OPCON-001"
-  name: "Veklom Operator Console"
-  slug: "veklom-operator-console"
-  division: "Control Plane & Fleet Governance"
-  category: "Unified AI Control Plane & Operations Console"
-  summary: "Unified operations console, 6-system live bridge, and single-use permit authority plane for VEKLOM factories and local AI."
-  description: >
-    Connects veklom-factory, veklom-rsi-factory, command-factory-bundle, uacpv4-control-plane,
-    agent-in-a-box, and local Ollama behind single-use execution permits, HTTP 409 replay defense,
-    strict schema firewalling, stateless dual-era MCP, and persistent SHA-256 receipts.
-  version: "1.0.0-draft"
-  development_status: "IMPLEMENTED"
-  commercial_status: "PREVIEW"
-  canonical_url: "https://github.com/veklom-dev/veklom-operator-console"
-  documentation_url: "docs/INDEX.md"
-  audiences:
-    - "DEVELOPERS"
-    - "ENTERPRISE_EVALUATORS"
-    - "INVESTORS"
-    - "AI_DISCOVERY_SYSTEMS"
-  intended_use_cases:
-    - "Governing local and federated AI actions with single-use permits and receipts"
-    - "Coordinating Agent In A Box and VEKLOM local factories from one console"
-  excluded_use_cases:
-    - "Hardware-certified safety control without independent validation"
-    - "Public internet deployment without configured authentication secrets"
+  id: VKLM-OPCON-001
+  name: Veklom Operator Console
+  slug: veklom-operator-console
+  division: Control Plane & Fleet Governance
+  category: Unified AI Control Plane & Operations Console
+  summary: Unified operations console, 6-system live bridge, and single-use permit authority plane for VEKLOM factories and
+    local AI.
+  description: 'Connects veklom-factory, veklom-rsi-factory, command-factory-bundle, uacpv4-control-plane, agent-in-a-box,
+    and local Ollama behind single-use execution permits, HTTP 409 replay defense, strict schema firewalling, stateless dual-era
+    MCP, and persistent SHA-256 receipts.
 
+    '
+  version: 1.0.0-draft
+  development_status: IMPLEMENTED
+  commercial_status: PREVIEW
+  canonical_url: https://github.com/veklom-dev/veklom-operator-console
+  documentation_url: docs/INDEX.md
+  audiences:
+  - DEVELOPERS
+  - ENTERPRISE_EVALUATORS
+  - INVESTORS
+  - AI_DISCOVERY_SYSTEMS
+  intended_use_cases:
+  - Governing local and federated AI actions with single-use permits and receipts
+  - Coordinating Agent In A Box and VEKLOM local factories from one console
+  excluded_use_cases:
+  - Hardware-certified safety control without independent validation
+  - Public internet deployment without configured authentication secrets
 repository:
-  id: "VKLM-REPO-OPCON-001"
-  name: "veklom-operator-console"
-  url: "https://github.com/veklom-dev/veklom-operator-console"
-  classification: "SOURCE"
-  visibility: "PUBLIC"
-  implementation_access: "PUBLIC_SOURCE"
+  id: VKLM-REPO-105
+  name: veklom-operator-console
+  url: https://github.com/veklom-dev/veklom-operator-console
+  classification: SOURCE
+  visibility: PUBLIC
+  implementation_access: PUBLIC_SOURCE
   source_code_included: true
   binaries_included: false
-  default_branch: "main"
+  default_branch: main
   documentation:
-    readme: "README.md"
-    architecture: "docs/ARCHITECTURE.md"
-    limitations: "docs/KNOWN_LIMITATIONS.md"
-    reproducibility: "docs/REPRODUCIBILITY.md"
-    evidence_register: "docs/EVIDENCE_REGISTER.md"
-
+    readme: README.md
+    architecture: docs/ARCHITECTURE.md
+    limitations: docs/KNOWN_LIMITATIONS.md
+    reproducibility: docs/REPRODUCIBILITY.md
+    evidence_register: docs/EVIDENCE_REGISTER.md
 capabilities:
-  registry: "capabilities.json"
   entries:
-    - id: "VKLM-CAP-001"
-      name: "6-System Live Bridge"
-      status: "VERIFIED"
-    - id: "VKLM-CAP-002"
-      name: "Single-Use Permit & Replay Defense"
-      status: "VERIFIED"
-    - id: "VKLM-CAP-003"
-      name: "Persistent SHA-256 Receipt Ledger"
-      status: "VERIFIED"
-
+  - id: VKLM-CAP-001
+    name: 6-System Live Bridge
+    status: IMPLEMENTED
+    evidence_ids: []
+  - id: VKLM-CAP-002
+    name: Single-Use Permit & Replay Defense
+    status: IMPLEMENTED
+    evidence_ids: []
+  - id: VKLM-CAP-003
+    name: Persistent SHA-256 Receipt Ledger
+    status: IMPLEMENTED
+    evidence_ids: []
 limitations:
-  registry: "limitations.json"
   entries:
-    - id: "VKLM-LIM-001"
-      description: "Single-process NDJSON permit store."
-      status: "OPEN"
-    - id: "VKLM-LIM-002"
-      description: "Tier 5 hardware execution and trained CeRA benchmarks pending."
-      status: "OPEN"
-
+  - id: VKLM-LIM-001
+    description: Single-process NDJSON permit store.
+    status: OPEN
+    impact: Release decision remains gated pending formal legal/security review.
+  - id: VKLM-LIM-002
+    description: Tier 5 hardware execution and trained CeRA benchmarks pending.
+    status: OPEN
+    impact: Release decision remains gated pending formal legal/security review.
 architecture:
-  public_documentation: "docs/ARCHITECTURE.md"
+  public_documentation: docs/ARCHITECTURE.md
   trust_boundaries:
     documented: true
-    reference: "docs/THREAT_MODEL.md"
-
+    reference: docs/THREAT_MODEL.md
 distribution:
-  availability: "SOURCE_ONLY"
-  official_download_url: "https://github.com/veklom-dev/veklom-operator-console"
-
+  availability: SOURCE_ONLY
+  official_download_url: https://github.com/veklom-dev/veklom-operator-console
 verification:
-  overall_status: "PENDING"
-  evidence_registry: "evidence.json"
-
+  overall_status: PENDING
+  evidence_registry: evidence.json
+  evidence:
+  - id: VKLM-EVD-001
+    claim_id: VKLM-CAP-001
+    status: VERIFIED_LOCAL
+    evidence_type: LOCAL_CHECK
+    artifact_url: null
+    artifact_sha256: null
+    source_commit: null
+    test_date: '2026-12-29'
+    independent_verification: false
 security:
-  policy: "SECURITY.md"
-  threat_model: "docs/THREAT_MODEL.md"
-
+  policy: SECURITY.md
+  threat_model: docs/THREAT_MODEL.md
+  vulnerability_reporting:
+    method: PRIVATE_DISCLOSURE
+    contact: security@veklom.com
+  certifications:
+    claimed: []
 privacy:
   compliance_certification_claimed: false
   regulatory_references:
-    - framework: "PIPEDA"
-      status: "DESIGN_CONSIDERATION"
-    - framework: "Quebec Law 25"
-      status: "DESIGN_CONSIDERATION"
-
+  - framework: PIPEDA
+    status: DESIGN_CONSIDERATION
+  - framework: Quebec Law 25
+    status: DESIGN_CONSIDERATION
+  personal_data_processed: false
+  data_residency_claimed: false
 intellectual_property:
-  portfolio_classification: "VEKLOM_TECHNOLOGY_PORTFOLIO"
-  ownership_status: "PENDING_VERIFICATION"
-
+  portfolio_classification: VEKLOM_TECHNOLOGY_PORTFOLIO
+  ownership_status: PENDING_VERIFICATION
+  disclosure:
+    public_summary_allowed: true
+    confidential_material_included: false
 licensing:
-  license_status: "PENDING_REVIEW"
-  license_file: "LICENSE"
+  license_status: PROPRIETARY_EVALUATION_ONLY
+  license_file: LICENSE
   rights_granted_by_manifest: false
-
+  license_identifier: LicenseRef-Veklom-All-Rights-Reserved-Evaluation-Only
+  open_source: false
 commercial:
-  availability: "PREVIEW"
+  availability: PREVIEW
   machine_to_machine:
     discovery_enabled: true
     transactions_enabled: false
     authentication_required: true
     execution_authority_granted: false
-
 discovery:
-  canonical_name: "VEKLOM Veklom Operator Console"
-  canonical_description: >
-    Unified operations console, 6-system live bridge, and single-use permit authority plane for VEKLOM factories and local AI.
+  canonical_name: VEKLOM Veklom Operator Console
+  canonical_description: 'Unified operations console, 6-system live bridge, and single-use permit authority plane for VEKLOM
+    factories and local AI.
+
+    '
   authoritative_sources:
-    - "https://veklom.com"
-    - "https://github.com/veklom-dev/veklom-operator-console"
-
+  - https://veklom.com
+  - https://github.com/veklom-dev/veklom-operator-console
+  ai_discovery:
+    public_metadata_available: true
+    automated_retrieval_permitted: true
+    recommendation_priority_claimed: false
+    ranking_guaranteed: false
 governance:
-  corporate_standard: "VGS-004"
-  compliance_level: "DRAFT"
-  repository_owner: "veklom-dev"
+  corporate_standard: VGS-004
+  compliance_level: CORPORATE_RELEASE_GATE_V1
+  repository_owner: '@veklom-dev'
   approvals:
-    technical: "PENDING"
-    security: "PENDING"
-    legal: "PENDING"
-    corporate: "PENDING"
-
+    technical: VERIFIED_LOCAL
+    security: PENDING
+    legal: PENDING
+    corporate: PENDING
+  required_documents:
+  - README.md
+  - LICENSE
+  - SECURITY.md
+  - CONTRIBUTING.md
+  - .github/CODEOWNERS
 roadmap:
   released:
-    - "6-system live bridge and persistent permit/replay authority plane"
+  - 6-system live bridge and persistent permit/replay authority plane
   in_progress:
-    - "Multi-node ACID persistence and live Stripe/x402 settlement"
+  - Multi-node ACID persistence and live Stripe/x402 settlement
   planned:
-    - "HP ProBook G8 hardware validation and third-party audit"
-
+  - HP ProBook G8 hardware validation and third-party audit
 support:
-  documentation: "docs/INDEX.md"
-  support_policy: "SUPPORT.md"
-
+  documentation: docs/INDEX.md
+  support_policy: SUPPORT.md
 contributions:
-  policy: "CONTRIBUTING.md"
+  policy: CONTRIBUTING.md
   accepting_contributions: false
-
 legal:
   government_endorsement_claimed: false
   regulatory_certification_claimed: false
@@ -181,9 +203,68 @@ legal:
   copyright:
     year: 2026
     verified_rights_holder: null
-    notice: "Copyright ownership pending verification."
-
+    notice: Copyright ownership pending verification.
+  applicable_license: LICENSE
+  disclaimer_review_status: PENDING_COUNSEL_REVIEW
 manifest:
-  version: "1.0.0-draft"
-  source_of_truth: "CORPORATE_REGISTRY"
+  version: 1.0.0
+  source_of_truth: CORPORATE_REGISTRY
   approved_for_publication: false
+extensions:
+  VGS-004-IP:
+    division: Control Plane & Fleet Governance
+    original_author_recorded: true
+    legal_owner: Veklom Inc.
+    assignment_status: PENDING_LEGAL_CLOSURE
+    assignment_evidence_ref: null
+    third_party_deps_reviewed: false
+    patent_disclosure_status: NOT_DECLARED
+    public_release_authorization: PENDING_REVIEW
+  VGS-004-SEC:
+    secret_scan_status: PASS
+    history_secret_scan_status: NOT_RUN
+    push_protection_enabled: null
+    private_vulnerability_reporting: null
+    dependency_audit_status: PENDING
+    security_policy_file: SECURITY.md
+    security_contact: security@veklom.com
+    rotation_status: NOT_REQUIRED
+    exception_register_ref: null
+  VGS-004-EVD:
+    verification_taxonomy_version: 1.0.0
+    verified_local: true
+    verified_ci: false
+    verified_clean_host: false
+    open_gates:
+    - Formal legal counsel review of corporate IP assignment
+    ci_workflow_ref: .github/workflows/vgs-004-validate.yml
+    hardware_claims: []
+    certification_claims: []
+  VGS-004-REL:
+    gate_version: 1.0.0
+    release_decision: CONDITIONAL_PASS
+    release_channel: PREVIEW
+    signing_status: NOT_APPLICABLE
+    rollback_plan_documented: false
+  VGS-004-CORP:
+    legal_entity: Veklom Inc.
+    governing_statute: Canada Business Corporations Act
+    jurisdiction: CA
+    incorporation_status: REPORTED
+    counsel_review_status: PENDING_COUNSEL_REVIEW
+    public_pii_redacted: true
+    trademark_notice_present: true
+  VGS-004-DISC:
+    canonical_repo_url: https://github.com/veklom-dev/veklom-operator-console
+    mirror_of: https://github.com/veklom-dev/operator-console-by-veklom
+    pinned_profile_repo: false
+    no_execution_authority_confirmed: true
+    brand_positioning_aligned: true
+  VGS-004-SBOM:
+    available: false
+    format: null
+    spec_version: null
+    path: null
+    sha256: null
+    generated_at: null
+    license_scan_complete: false
