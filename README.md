@@ -1,3 +1,5 @@
+> **Governance-Docs Mirror Notice:** This repository (`veklom-dev/veklom-operator-console`) is retained as a **governance-docs mirror**. The **canonical** Operator Console repository is [`https://github.com/veklom-dev/operator-console-by-veklom`](https://github.com/veklom-dev/operator-console-by-veklom).
+
 <div align="center">
 
 <img src="./assets/veklom-logo.svg" alt="VEKLOM" width="240">
